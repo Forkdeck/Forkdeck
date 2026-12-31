@@ -13,7 +13,7 @@ client = ["dep:tokio", "dep:tokio-rustls", "dep:rustls", "dep:rcgen", "dep:futur
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 ts-rs = "12"
-fory = "0.17"
+fory = "1.4"
 fory-core = "0.17"
 tarpc-fory = "0.1"
 fory-rpc-streaming = "0.1.1"
