@@ -853,8 +853,8 @@ dependencies = [
 name = "forkdeck-remote-proto"
 version = "0.1.0"
 dependencies = [
- "fory",
- "fory-core",
+ "fory 1.4.0",
+ "fory-core 0.17.0",
  "fory-rpc-streaming",
  "futures",
  "rcgen",
@@ -884,8 +884,18 @@ version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1f24a01bf844f8869ec1cc6ca2204c09e0e1844eea850de5f171271c97c3136e"
 dependencies = [
- "fory-core",
- "fory-derive",
+ "fory-core 0.17.0",
+ "fory-derive 0.17.0",
+]
+
+[[package]]
+name = "fory"
+version = "1.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "47379370722674846b6f0910570542d5058d32f68928b6f047ff1db66abae22f"
+dependencies = [
+ "fory-core 1.7.8",
+ "fory-derive 1.7.8",
 ]
 
 [[package]]
@@ -905,16 +915,43 @@ dependencies = [
 ]
 
 [[package]]
+name = "fory-core"
+version = "1.7.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dd125f383c178943a8dafc9e17f44b63c9c9860b04ba26525c249904c88e5746"
+dependencies = [
+ "byteorder",
+ "num-bigint",
+ "num-traits",
+ "num_enum",
+ "pastey",
+ "thiserror 1.0.69",
+]
+
+[[package]]
 name = "fory-derive"
 version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6e8225fa3969d36d9244b35c59d200190db912fecc6ff4bf02ef1f3d3706821f"
 dependencies = [
- "fory-core",
+ "fory-core 0.17.0",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
  "thiserror 1.0.69",
+]
+
+[[package]]
+name = "fory-derive"
+version = "1.7.8"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bc38d5a37809c9a3658d64967e81d9573af77b872a3fbca09f74ceb8c2ad2e33"
+dependencies = [
+ "fory-core 1.7.8",
+ "proc-macro-crate",
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
 ]
 
 [[package]]
@@ -924,8 +961,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c8846e96b2c49f50af39ed537339bdd295b9f9091e1a93c368682cbd0a2caf33"
 dependencies = [
  "bytes",
- "fory",
- "fory-core",
+ "fory 0.17.0",
+ "fory-core 0.17.0",
  "futures",
  "pin-project",
  "serde",
@@ -1946,6 +1983,12 @@ name = "paste"
 version = "1.0.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a"
+
+[[package]]
+name = "pastey"
+version = "0.2.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7a28d003a040eac4d70a6c40185593e79451f27a6e870dcdfb90b53fa7b2083b"
 
 [[package]]
 name = "pem"
@@ -3024,8 +3067,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "eb79c6514b0228c2477b808ee6c33cecc4ee202d0dca26328780a8a64e1dd325"
 dependencies = [
  "bytes",
- "fory",
- "fory-core",
+ "fory 0.17.0",
+ "fory-core 0.17.0",
  "futures",
  "pin-project",
  "serde",
@@ -3220,7 +3263,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cc8d42a23ca2043d6d55cf5dafb42ef0a975badc20a6c945c0e4329f05a9be84"
 dependencies = [
  "bytes",
- "fory",
+ "fory 0.17.0",
  "tokio-serde",
 ]
 
